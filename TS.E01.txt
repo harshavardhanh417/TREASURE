@@ -1,0 +1,46 @@
+﻿Created By Exterro® FTK® Imager 8.2.0.26 
+
+Case Information: 
+Acquired using: ADI8.2.0.26
+Case Number:  
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for C:\Users\HARSHAVARDHAN\OneDrive\ドキュメント\Desktop\TS:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 12
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 204,800
+[Physical Drive Information]
+ Drive Model: Microsoft Virtual Disk
+ Drive Interface Type: SCSI
+ Removable drive: False
+ Source data size: 100 MB
+ Sector count:    204800
+[Computed Hashes]
+ MD5 checksum:    7ef5594188d5da3723be5b97c309bfe4
+ SHA1 checksum:   6c7bfb42e881cab21878d1b3c020b28207891573
+
+Image Information:
+ Acquisition started:   Mon Dec  1 12:09:19 2025
+ Acquisition finished:  Mon Dec  1 12:09:19 2025
+ Segment list:
+  C:\Users\HARSHAVARDHAN\OneDrive\ドキュメント\Desktop\TS.E01
+ COMPUTED HASH :  7ef5594188d5da3723be5b97c309bfe4
+ COMPUTED HASH :  6c7bfb42e881cab21878d1b3c020b28207891573
+
+Image Verification Results:
+ Verification started:  Mon Dec  1 12:09:19 2025
+ Verification finished: Mon Dec  1 12:09:20 2025
+ MD5 checksum:    7ef5594188d5da3723be5b97c309bfe4 : verified
+ SHA1 checksum:   6c7bfb42e881cab21878d1b3c020b28207891573 : verified
